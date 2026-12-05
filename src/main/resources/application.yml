@@ -1,0 +1,14 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+spring:
+  datasource:
+    url: ${CLINIC_DB_URL:jdbc:postgresql://localhost:5432/clinic}
+    username: ${CLINIC_DB_USER:clinic}
+    password: ${CLINIC_DB_PASSWORD:clinic-local-only}
+  sql:
+    init:
+      mode: always
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
